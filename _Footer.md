@@ -1,1 +1,1 @@
-## # Hi this is our custom footer
+## Hi this is our custom footer
